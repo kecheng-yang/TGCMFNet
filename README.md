@@ -1,6 +1,6 @@
 # TGCMFNet: A Text-Guided Cross-Modal Fusion Network for Multimodal Remote Sensing Image Classification
 
-Official PyTorch implementation of **TGCMFNet**, as presented in *PeerJ Computer Science*:
+Official PyTorch implementation of **TGCMFNet**:
 **"TGCMFNet: A Text-Guided Cross-Modal Fusion Network for Multimodal Remote Sensing Image Classification"**
 by Baokai Zu, Kecheng Yang, Hairong Yan, Yafang Li, Hongyuan Wang, and Ziping He.
 
@@ -203,14 +203,13 @@ python demo.py --dataset augsburg --patch_size 10 --depth 1 --learning_rate 1e-4
 
 ## Citations
 
-If you find this code or methodology useful in your research, please cite our paper:
+If you find this code or methodology useful in your research, please cite this repository (full publication details will be added once available):
 
 ```bibtex
-@article{zu2025tgcmfnet,
+@misc{zu_tgcmfnet,
   title={TGCMFNet: A Text-Guided Cross-Modal Fusion Network for Multimodal Remote Sensing Image Classification},
   author={Zu, Baokai and Yang, Kecheng and Yan, Hairong and Li, Yafang and Wang, Hongyuan and He, Ziping},
-  journal={PeerJ Computer Science},
-  year={2025}
+  howpublished={\url{https://github.com/kecheng-yang/TGCMFNet}}
 }
 ```
 
